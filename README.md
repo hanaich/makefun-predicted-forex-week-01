@@ -1,7 +1,8 @@
 # Arunika Forex Desk — predicted-forex-week-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--forex--week--01-blue)](https://make.fun/bounty/predicted-forex-week-01)
-[![repo](https://img.shields.io/badge/github-hanaich%2Fmakefun--predicted--forex--week--01-black)](https://github.com/hanaich/makefun-predicted-forex-week-01)
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/hanaich/makefun-predicted-forex-week-01/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/hanaich/makefun-predicted-forex-week-01/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
 
 A live paper-forex desk for the make.fun **predicted-forex-week-01** race on
 [predicted.gg](https://predicted.gg): five forex trading days (Dec 28/29/30/31
